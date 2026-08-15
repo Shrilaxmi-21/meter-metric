@@ -1,0 +1,77 @@
+*{
+    box-sizing: 0;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #1c1c1c;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    padding: 40px;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    width: 350px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0.3);
+
+}
+ .hearder{
+    background-color: purple;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   text-align: center;
+   width: 100%;
+   padding: 30px 20px;
+   color: white;
+
+ }
+#convert{
+ color: #f4f4f4;
+ background: purple;
+ text-align: center;
+ font-size: 36px;
+ font-weight: bold ;
+ outline: none;
+ border: none;
+}
+#convert-id{
+    background: white;
+    color: solid black;
+    border: 3px solid black;
+    padding:5px;
+    padding-bottom: 2px;
+    padding-right: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+
+}
+.result{
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.length,.volume,.card{
+    background-color:#ffff;
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 8px;
+    
+}
+#len,#vol,#mass{
+    font-size: 12px;
+    color: #a92f2f;
+    font-weight: normal;
+
+}
